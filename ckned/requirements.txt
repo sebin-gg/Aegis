@@ -2,7 +2,7 @@ fastapi==0.168.5
 uvicorn==0.58.0
 httpx==0.29.0
 google-generativeai==0.8.6
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 transformers
 torch
 json-repair
